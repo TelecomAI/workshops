@@ -8,6 +8,10 @@ Below is a summary of the available workshops:
   * **Topics covered:** Deep Learning foundations, Multi-Layer Perceptrons (MLP), Perceptrons, and Gradient Descent.
   * **Hands-on Session (TP):** Practical implementation and training on the **MNIST** dataset.
 
+* **Workshop 2: Introduction to Data Science**
+  * **Topics covered:** Exploratory data analysis, data preparation, and classical machine learning (KNN, decision trees, logistic regression, random forests).
+  * **Hands-on Session (TP):** Genre classification on the **Spotify Tracks** dataset, with a baseline model and accuracy comparison across models.
+
 * *(Future workshops will be added here as they take place.)*
 
 ## Organisation
